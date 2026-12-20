@@ -2,6 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.shaderxdroid.vktest">
     <uses-feature android:name="android.hardware.vulkan.version" android:version="0x400003" android:required="true" />
+    <queries><package android:name="com.shaderxdroid.volvisionmods" /></queries>
     <application
         android:label="SX Vulkan Test"
         android:hasCode="false"
